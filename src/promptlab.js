@@ -46,7 +46,7 @@ const TECHNIQUES = [
   },
   {
     title: 'Few Shot Prompting',
-    concept: ['Provide input-output examples', 'Understands pattern and structure'],
+    concept: ['Provide input-output examples', 'Understands the pattern and structure'],
     impact: ['Consistent questions', 'Standardized feedback'],
   },
   {
@@ -56,7 +56,7 @@ const TECHNIQUES = [
   },
   {
     title: 'Role Based Prompting',
-    concept: ['Make AI think and act in a certain way with an idea on outcome'],
+    concept: ['Make AI think and act in a certain way with an idea of the outcome'],
     impact: ['An output fit for a given situation:', '• Designing lectures', '• Student feedback', '• Preparing interview questions', '• Creating training materials'],
   },
 ];

@@ -25,7 +25,7 @@ const SECTIONS = [
     'Zero Shot prompting: concept and impact.',
   ]],
   ['Few Shot prompting', [
-    'Cooper asks for a 3 line structured summary.',
+    'Cooper asks for a 3-line structured summary.',
     'Smark\'s verdict: "Could be better."',
     'The refined prompt adds an example to follow.',
     'Few Shot prompting: concept and impact.',
@@ -33,7 +33,7 @@ const SECTIONS = [
   ['Chain of Thought prompting', [
     'Cooper asks for a detailed review of a paper.',
     'Smark\'s verdict: "Could be better."',
-    'The refined prompt asks for step by step reasoning.',
+    'The refined prompt asks for step-by-step reasoning.',
     'Chain of Thought prompting: concept and impact.',
   ]],
   ['Role Based prompting', [
